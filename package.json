@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-whattrack",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "UK Pokémon card prices from live shows and other UK sales, in your n8n workflows",
 	"license": "MIT",
 	"homepage": "https://whattrack.io/api/",
