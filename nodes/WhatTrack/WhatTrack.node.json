@@ -1,0 +1,12 @@
+{
+	"node": "n8n-nodes-whattrack.whatTrack",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Data & Storage", "Sales"],
+	"resources": {
+		"credentialDocumentation": [
+			{ "url": "https://github.com/whattrack/n8n-nodes-whattrack?tab=readme-ov-file#credentials" }
+		],
+		"primaryDocumentation": [{ "url": "https://whattrack.io/api/docs/" }]
+	}
+}

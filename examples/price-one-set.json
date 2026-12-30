@@ -1,0 +1,96 @@
+{
+  "name": "Cards of one set from £20",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "a1",
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "card",
+        "operation": "getAll",
+        "query": "",
+        "returnAll": false,
+        "limit": 200,
+        "filters": {
+          "setCode": "30C",
+          "language": "en",
+          "realSalesOnly": true
+        },
+        "simplify": true
+      },
+      "id": "a2",
+      "name": "WhatTrack",
+      "type": "n8n-nodes-whattrack.whatTrack",
+      "typeVersion": 1,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ $json.price_gbp }}",
+              "rightValue": 20,
+              "operator": {
+                "type": "number",
+                "operation": "gte"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "a3",
+      "name": "£20 or more",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.2,
+      "position": [
+        440,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Start": {
+      "main": [
+        [
+          {
+            "node": "WhatTrack",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WhatTrack": {
+      "main": [
+        [
+          {
+            "node": "£20 or more",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {}
+}
