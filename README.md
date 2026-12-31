@@ -2,7 +2,7 @@
 
 **UK Pokémon card prices in your n8n workflows, from live shows and other UK sales.**
 
-We watch UK live shows all day long and record what the cards sell for, in pounds. With this [n8n](https://n8n.io/) community node your workflow looks a card up and carries on with the price: into a spreadsheet, a message, your stock list.
+We watch UK live shows all day long and record what the cards sell for. With this [n8n](https://n8n.io/) community node your workflow looks a card up and carries on with the price: into a spreadsheet, a message, your stock list.
 
 [Installation](#installation) · [Credentials](#credentials) · [Operations](#operations) · [Example](#example) · [Good to know](#good-to-know)
 
